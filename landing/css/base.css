@@ -1,0 +1,61 @@
+/* Base styles and variables */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-primary: #27d879;
+    --color-black: #000000;
+    --color-white: #ffffff;
+    --color-gray-light: #f0f0f0;
+    --color-gray-medium: #5c5c5c;
+    --color-gray-dark: #3f3d3d;
+    --color-text-light: #dddddd;
+    --color-text-highlight: #ebf9f1;
+    --color-badge-bg: rgba(126, 115, 18, 0.4);
+    --color-badge-text: #dcf063;
+    --color-tag-green: #148f63;
+
+    --font-family: 'Poppins', sans-serif;
+
+    --border-radius-sm: 3px;
+    --border-radius-md: 10px;
+    --border-radius-lg: 12px;
+    --border-radius-xl: 40px;
+    --border-radius-round: 59px;
+
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 12px;
+    --spacing-lg: 16px;
+    --spacing-xl: 20px;
+}
+
+body {
+    font-family: var(--font-family);
+    background-color: var(--color-white);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 500;
+}
+
+.section-title {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--color-black);
+    text-align: center;
+    line-height: 21px;
+    margin-bottom: var(--spacing-lg);
+}

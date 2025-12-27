@@ -1,0 +1,31 @@
+/* Layout structure */
+
+.cv {
+    width: 100%;
+    min-width: 595px;
+    min-height: 842px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.cv__container {
+    width: 555px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.cv__row {
+    display: flex;
+    gap: 20px;
+}
+
+.cv__row > * {
+    flex: 1;
+}
+
+.cv__row > .experience {
+    flex: 2;
+}

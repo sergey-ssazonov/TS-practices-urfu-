@@ -1,0 +1,15 @@
+/* Experience section */
+
+.experience {
+    background-color: var(--color-gray-light);
+    border-radius: var(--border-radius-lg);
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+}
+
+.experience__list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}

@@ -1,0 +1,98 @@
+/* Education section */
+
+.education {
+    background-color: var(--color-gray-light);
+    border-radius: var(--border-radius-lg);
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+}
+
+.education__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.education__column {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Education Card */
+.education-card {
+    background-color: var(--color-white);
+    border-radius: var(--border-radius-md);
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.education-card--highlighted {
+    background-color: var(--color-primary);
+}
+
+.education-card__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.education-card__year {
+    font-size: 10px;
+    font-weight: 500;
+    color: var(--color-black);
+    line-height: 15px;
+}
+
+.education-card--highlighted .education-card__year {
+    color: var(--color-white);
+}
+
+.education-card__check {
+    color: var(--color-white);
+}
+
+.education-card__body {
+    display: flex;
+    flex-direction: column;
+}
+
+.education-card__title {
+    font-size: 10px;
+    font-weight: 500;
+    color: var(--color-black);
+    line-height: 15px;
+}
+
+.education-card--highlighted .education-card__title {
+    color: var(--color-white);
+}
+
+.education-card__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 2px;
+    margin-top: -2px;
+    font-size: 8px;
+    font-weight: 400;
+    line-height: 12px;
+    color: var(--color-tag-green);
+}
+
+.education-card--highlighted .education-card__tags {
+    color: var(--color-text-highlight);
+}
+
+.education-card__institution {
+    font-size: 8px;
+    font-weight: 400;
+    color: var(--color-black);
+    line-height: 12px;
+}
+
+.education-card--highlighted .education-card__institution {
+    color: var(--color-white);
+}

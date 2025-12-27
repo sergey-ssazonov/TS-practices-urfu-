@@ -1,0 +1,68 @@
+/* Interests section */
+
+.interests {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.interests__card {
+    width: 267px;
+    background-color: var(--color-gray-light);
+    border-radius: var(--border-radius-lg);
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.interests__title {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--color-black);
+    text-align: center;
+    line-height: 21px;
+}
+
+.interests__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.interest-tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    background-color: var(--color-white);
+    border-radius: var(--border-radius-xl);
+    font-size: 10px;
+    font-weight: 400;
+    color: var(--color-black);
+    line-height: 15px;
+}
+
+.interests__contact {
+    width: 267px;
+    background-color: var(--color-black);
+    border-radius: var(--border-radius-lg);
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 120px;
+}
+
+.interests__text {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--color-white);
+    line-height: 21px;
+}
+
+.interests__email {
+    font-size: 10px;
+    font-weight: 400;
+    color: var(--color-text-light);
+    line-height: 15px;
+}
